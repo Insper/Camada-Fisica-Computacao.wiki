@@ -1,12 +1,3 @@
----
-title: Camada Física - Avaliação
-subtitlepage-note: Avaliação
-author: Rafael Corsi - rafael.corsi@insper.edu.br
-date: 2017
----
-
-# Critérios de avaliação 
-
 É necessário cumprirem com seguintes requisitos :
 
 - Entregáveis projetos :
