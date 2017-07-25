@@ -1,0 +1,1 @@
+Informações sobre o artigo e apresentação
