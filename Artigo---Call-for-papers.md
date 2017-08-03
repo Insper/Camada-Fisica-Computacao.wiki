@@ -74,7 +74,7 @@ O Insper CamadaFisicaCOM 2018 solicita trabalhos de pesquisa que descrevem contr
 - Smart multi-energy infrastructures and the environment
 
 # Eletrônica
-[http://embeddedcomputing.me/en/meco-2017]\(https://www.ieee.org/conferences_events/conferences/conferencedetails/index.html?Conf_ID=36717)
+[http://embeddedcomputing.me/en/meco-2017](https://www.ieee.org/conferences_events/conferences/conferencedetails/index.html?Conf_ID=36717)
 
 - Microelectronics Device Processing
 - Process Integration and Reliability Testing
