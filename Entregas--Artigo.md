@@ -25,9 +25,9 @@ Sites interessantes para busca de ideias :
 - [Scientific American](https://www.scientificamerican.com/tech/)
 - [Scientific American](https://www.scientificamerican.com/tech/)
 
-como no exemplo a seguir: URL
+Para cada ideia proposta, deve-se classificar-lá em um dos tópicos listados na página (https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo---Call-for-papers).
 
-- Ideias
+Como no exemplo a seguir
 
 ### Entrega 2 - Resumo + Bibliografia
 
