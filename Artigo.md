@@ -1,6 +1,6 @@
 # Informações sobre o artigo e apresentação
 
-Fábio Ayres - 2016 :
+Fábio Ayres (2016, Insper) :
 
 > A computação dissociada do mundo físico é uma bela disciplina da Matemática, válida enquanto exercício da nossa capacidade intelectual e criativa. A computação como ferramenta transformadora da sociedade no século XX e XXI requer implementações tangíveis, alicerçadas no uso inovador de fenômenos físicos e técnicas matemáticas: este é o objeto de estudo do Engenheiro de Computação. 
 
