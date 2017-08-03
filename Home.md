@@ -1,5 +1,11 @@
-
+# Camada Física da Computação
 
 ## Software
 - [Softwares necessários](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Softwares)
 - [Tutorial de configuração](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Configurando-ambiente)
+
+## Hardware
+
+### Conexões 
+
+- [Modo Loopback](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Hardware---Comunica%C3%A7%C3%A3o-modo-LoopBack)
