@@ -14,29 +14,39 @@ Fábio Ayres (2016, Insper) :
 
 Todas as entregas devem ser feitas via github, 
 
-### Entrega 1 
+### Entrega 1 - Ideias 
 
 A primeira entrega consiste em um documento que contém ideias sobre a pesquisa, deve possuir no mínimo dois
-tópicos distintos, com um paragrafo para cada tópico, como no exemplo a seguir: URL
+tópicos distintos, com um paragrafo para cada tópico, se atente aos tópicos listados na página : [Call-For-Papers](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo---Call-for-papers), ideias muito fora das propostas devem ser evitadas.
+
+Sites interessantes para busca de ideias : 
+- [IEEE Spectrum](http://spectrum.ieee.org/)
+- [Revista pesquisa FAPESP](http://revistapesquisa.fapesp.br/)
+- [Scientific American](https://www.scientificamerican.com/tech/)
+- [Scientific American](https://www.scientificamerican.com/tech/)
+
+como no exemplo a seguir: URL
 
 - Ideias
 
-### Entrega 2 
+### Entrega 2 - Resumo + Bibliografia
 
 - Pesquisa bibliográfica
 - Resumo
 - Peer-review
 
-### Entrega 3 
+### Entrega 3 - Peer Review (entrega 2)
 
 - Artigo estendido 
 - Peer-review 
 
-### Entrega 4
+### Entrega 4 - Artigo Estendido 
 
-- Artigo final
-- Apresentação
+### Entrega 5 - Peer Review (entrega 4)
 
+### Entrega 6 - Artigo Final
+
+### Entrega 7 - Apresentação
 
 ## Links úteis 
 
