@@ -10,7 +10,7 @@ Fábio Ayres (2016, Insper) :
 
 ## Artigo
 
-Artigos científicos é um do mais importante meio de divulgação científica (de todas as áreas !) sendo muito utilizado por pesquisadores para expor novos resultados. Acessar esse meio é abrir uma nova frente para busca de referências e materiais de estudos.  
+Artigos científicos são um dos mais importantes meios de divulgação científica (de todas as áreas !) sendo muito utilizado por pesquisadores para expor novos resultados. Acessar esse meio é abrir uma nova frente para busca de referências e materiais de estudos.  
 
 ### Tópico 
 
