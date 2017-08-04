@@ -61,3 +61,5 @@ Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-d
 pip3 install pyserial
 pip3 install construct
 ````
+
+by: Eduardo Marossi
