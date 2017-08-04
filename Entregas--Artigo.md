@@ -17,7 +17,7 @@ Todas as entregas devem ser feitas via github,
 ### Entrega 1 - Ideias 
 
 A primeira entrega consiste em um documento que contém ideias sobre a pesquisa, deve possuir no mínimo dois
-tópicos distintos, com um paragrafo para cada tópico, se atente aos tópicos listados na página : [Call-For-Papers](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo---Call-for-papers), ideias muito fora das propostas devem ser evitadas.
+tópicos distintos, com um paragrafo para cada tópico, se atente aos tópicos listados na página : [Call-For-Papers](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo-Call-for-papers), ideias muito fora das propostas devem ser evitadas.
 
 Sites interessantes para busca de ideias : 
 - [IEEE Spectrum](http://spectrum.ieee.org/)
@@ -25,7 +25,7 @@ Sites interessantes para busca de ideias :
 - [Scientific American](https://www.scientificamerican.com/tech/)
 - [Scientific American](https://www.scientificamerican.com/tech/)
 
-Para cada ideia proposta, deve-se classificar-lá em um dos tópicos listados na página (https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo---Call-for-papers).
+Para cada ideia proposta, deve-se classificar-lá em um dos tópicos listados na página (https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo-Call-for-papers).
 
 Como no exemplo a seguir : 
 
