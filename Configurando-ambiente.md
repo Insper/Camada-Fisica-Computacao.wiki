@@ -30,7 +30,9 @@ pip3 install construct
 
 1. Instale o pip 
 
+```` bash
 sudo apt-get install python-pip
+````
 
 2. Obtenha os pacotes necessários : 
 
