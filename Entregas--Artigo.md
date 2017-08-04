@@ -23,7 +23,6 @@ Sites interessantes para busca de ideias :
 - [IEEE Spectrum](http://spectrum.ieee.org/)
 - [Revista pesquisa FAPESP](http://revistapesquisa.fapesp.br/)
 - [Scientific American](https://www.scientificamerican.com/tech/)
-- [Scientific American](https://www.scientificamerican.com/tech/)
 
 Para cada ideia proposta, deve-se classificar-lá em um dos tópicos listados na página call for papers.
 
