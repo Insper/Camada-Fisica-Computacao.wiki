@@ -13,7 +13,9 @@
 
 4. Vamos atualizar o Gerenciador de módulos e dependências do Python3. Para isto, abra o Prompt de Comando (cmd.exe) e execute o seguinte comando
 
+```` bash
 pip -U install pip
+````
 
 Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-date_
 
