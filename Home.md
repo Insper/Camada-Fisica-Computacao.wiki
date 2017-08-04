@@ -16,4 +16,4 @@
 
 ### Artigos
  - [Call for papers](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo---Call-for-papers)
- - [Descrição artigo](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Entregas---Artigo)
+ - [Descrição artigo](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Entregas--Artigo)
