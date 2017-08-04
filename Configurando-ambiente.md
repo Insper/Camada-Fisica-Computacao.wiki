@@ -19,12 +19,23 @@ Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-d
 
 5. Para poder utilizar a comunicação Serial no Python3, será necessário instalar a biblioteca pyserial. Instalaremos também a biblioteca construct que auxilia na criação de blocos de datagrama.
 
-
-	pip3 install pyserial
-
-	pip3 install construct
+```` bash
+pip3 install pyserial
+pip3 install construct
+````
 
 # Ubuntu (Linux)
+
+1. Instale o pip 
+
+sudo apt-get install python-pip
+
+2. Obtenha os pacotes necessários : 
+
+```` bash
+sudo pip3 install pyserial
+sudo pip3 install construct
+````
 
 # OS X 10.11
 
@@ -34,15 +45,15 @@ Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-d
 
 3. Vamos atualizar o Gerenciador de módulos e dependências do Python3. Abra o Terminal do OS X, e execute o seguinte comando
 
-
-	pip3 -U install pip
+```` bash
+pip3 -U install pip
+````
 
 Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-date_
 
 4. Para poder utilizar a comunicação Serial no Python3, será necessário instalar a biblioteca pyserial. Instalaremos também a biblioteca construct que auxilia na criação de blocos de datagrama.
 
-
-	pip3 install pyserial
-
-	pip3 install construct
-
+```` bash
+pip3 install pyserial
+pip3 install construct
+````
