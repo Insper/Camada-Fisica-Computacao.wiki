@@ -27,7 +27,14 @@ Sites interessantes para busca de ideias :
 
 Para cada ideia proposta, deve-se classificar-lá em um dos tópicos listados na página (https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo---Call-for-papers).
 
-Como no exemplo a seguir
+Como no exemplo a seguir : 
+
+> Car-to-car communication 
+>
+> Com a chegada de veículos terrestres autônomos ao meio comercial é de extrema necessidade a implementação de uma forma padronizada de comunicações entre os automóveis (car-to-car), esse artigo propõe a análise das formas atuais de comunicação entre automóveis e seus impactos na tecnologia e sociedade.
+
+- Referências : https://www.technologyreview.com/s/534981/car-to-car-communication/
+- Tópico : Vehicular networks
 
 ### Entrega 2 - Resumo + Bibliografia
 
