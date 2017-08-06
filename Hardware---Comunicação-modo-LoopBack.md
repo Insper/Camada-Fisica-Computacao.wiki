@@ -18,7 +18,6 @@ No nosso projeto, utilizamos o Arduino como placa de rede, e o protocolo UART co
 
 ![LoopBack UART fluxo de dados](https://raw.githubusercontent.com/wiki/Insper/Camada-Fisica-Computacao/imagens/loopback-diagrama3.png)
 
-
 ## Conexão :
 
 - Conectar o TX0 (pino 1) no RX0 (pino 0)
@@ -27,3 +26,10 @@ No nosso projeto, utilizamos o Arduino como placa de rede, e o protocolo UART co
 ![Modo LoopBack](https://raw.githubusercontent.com/wiki/Insper/Camada-Fisica-Computacao/imagens/hardware-loopback.jpg)
 
 ![Modo LoopBack](https://raw.githubusercontent.com/wiki/Insper/Camada-Fisica-Computacao/imagens/loopback-diagrama1.png)
+
+## Uso do modo loopBack 
+
+
+
+
+
