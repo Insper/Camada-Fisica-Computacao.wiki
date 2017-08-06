@@ -18,7 +18,13 @@
 
 ## Projetos 
 
-### Protocolos
+- Protocolo 1 : Client Server e Datagrama 
+- Protocolo 2 : Link seguro
+- Aplicação áudio
+- Serialização 
+- Transmissão de dados
+- Eletrônica
+- Energia
 
 ### Artigos
  - [Call for papers](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Artigo-Call-for-papers)
