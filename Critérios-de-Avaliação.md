@@ -1,32 +1,20 @@
----
-title: Camada Física - Avaliação
-subtitlepage-note: Avaliação
-author: Rafael Corsi - rafael.corsi@insper.edu.br
-date: 2017
----
-
 # Critérios de avaliação 
 
 É necessário cumprirem com seguintes requisitos :
 
-- Entregáveis projetos :
-    - Mínimo 60 % com nota C no prazo (grupo)
-    - Mínimo 80 % do total com nota C (grupo)
-    - Aluno avaliado positivamente no trabalho em grupo
-        - CATME
-        - Acompanhamento : sprints projeto (trello) e github
+- Projetos :
+    - 50 % das entregas no prazo com no **C**
+    - 90 % das entregas com nota **C**
+    - Colaboração no grupo (trello, github, catme, avaliação oral)
 
-- Entregáveis artigo :
-    - 50 % com nota C no prazo 
-    - Conceito mínimo C para :
-        - Resumo
-        - Artigo final 
-        - PeerReview
-        - Apresentação 
-      
-- Quiz/provas individuais 
-    - 60 % das provas/ quiz com média C
-    
+- Avaliação individual :
+    - Duas provas + Quizes
+        - nota final (NF) superior a 5
+        - NF = mean(provas)/2 + mean(quizes)/2
+
+- Artigo
+    - C em todos os entregáveis principais do artigo.
+
 - Avaliação individual
     - Mínimo C na avaliação individual (entrevista)
 
