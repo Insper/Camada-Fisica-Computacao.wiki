@@ -1,10 +1,23 @@
 # Camada Física da Computação
+- Professor : Rafael Corsi
+- Auxiliar de ensino : Eng. Eduardo Marossi 
+- Aulas : Quintas e Sextas às 13h30 - 15h30
+- Atendimentos segundas feiras às 13h30.
 
-## Avaliação
+### Canais de comunicação 
+
+Caso deseje conversar ou tirar dúvidas, favor usar um dos meios de comunicação a baixo :
+
+- Rafael Corsi : rafael.corsi@insper.edu.br
+    - Sala engenharia 6 andar
+
+- Slack : https://camada-fisica.slack.com
+ 
+### Sobre o curso
 
 - [Critérios de avaliação 
 ](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o)
-
+- [Plano de aula]()
 
 ## Software
 - [Softwares necessários](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Softwares)
