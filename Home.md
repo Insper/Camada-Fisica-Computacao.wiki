@@ -31,11 +31,11 @@ Caso deseje conversar ou tirar dúvidas, favor usar um dos meios de comunicaçã
 
 ## Projetos 
 
-- Protocolo 1 : Client Server e Datagrama 
-- Protocolo 2 : Link seguro
-- Aplicação áudio
-- Serialização 
-- Transmissão de dados
+- Enlace 1 : Client Server e Datagrama 
+- Enlace 2 : Link seguro
+- Aplicação : áudio
+- Física : Serialização / desserialização
+- Telecomunicações : Transmissão de dados
 - Eletrônica
 - Energia
 
