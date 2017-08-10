@@ -21,7 +21,7 @@ Caso deseje conversar ou tirar dúvidas, favor usar um dos meios de comunicaçã
 
 ## Software
 - [Softwares necessários](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Softwares)
-- [Tutorial de configuração](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Configurando-ambiente)
+- [Configurando o ambiente](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Configurando-ambiente)
 
 ## Hardware
 
