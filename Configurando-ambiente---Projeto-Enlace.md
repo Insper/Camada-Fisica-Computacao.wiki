@@ -50,7 +50,7 @@ sudo pip3 install construct
 3. Vamos atualizar o Gerenciador de módulos e dependências do Python3. Abra o Terminal do OS X, e execute o seguinte comando
 
 ```` bash
-pip3 -U install pip
+pip3 install pip -U
 ````
 
 Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-date_
