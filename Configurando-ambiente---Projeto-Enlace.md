@@ -17,13 +17,6 @@
 pip install pip -U
 ````
 
-ou,dependendo do ambiente :
-
-```` bash
-pip install pyserial
-pip install construct
-````
-
 Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-date_
 
 5. Para poder utilizar a comunicação Serial no Python3, será necessário instalar a biblioteca pyserial. Instalaremos também a biblioteca construct que auxilia na criação de blocos de datagrama.
@@ -81,6 +74,13 @@ Se estiver tudo correto, você receberá a mensagem _Requeriment already up-to-d
 ```` bash
 pip3 install pyserial
 pip3 install construct
+````
+
+ou,dependendo do ambiente :
+
+```` bash
+pip install pyserial
+pip install construct
 ````
 
 by: Eduardo Marossi
