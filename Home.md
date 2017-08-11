@@ -21,13 +21,13 @@ Caso deseje conversar ou tirar dúvidas, favor usar um dos meios de comunicaçã
 
 ## Software
 - [Softwares necessários](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Softwares)
-- [Configurando o ambiente](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Configurando-ambiente)
+- [Configurando o ambiente](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Configurando-ambiente---Projeto-Enlace)
 
 ## Hardware
 
 ### Conexões 
 
-- [Modo Loopback](https://github.com/Insper/Camada-Fisica-Computacao/wiki/Hardware---Comunica%C3%A7%C3%A3o-modo-LoopBack)
+- [Modo Loopback](https://github.com/Insper/Camada-Fisica-Computacao/tree/master/3-Projetos/0-COM-LoopBack)
 
 ## Projetos 
 
